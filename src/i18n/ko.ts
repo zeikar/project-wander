@@ -58,6 +58,7 @@ export const ko: Strings = {
     reading: "해설",
     language: "언어",
     source: "GitHub",
+    madeBy: "제작",
     tomorrow: (sky, wind) => `내일 하늘 · ${sky}, ${wind}`,
     today: (sky, wind) => `오늘 하늘 · ${sky}, ${wind}`,
   },

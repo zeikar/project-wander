@@ -67,6 +67,7 @@ export const en: Strings = {
     reading: "Reading",
     language: "Language",
     source: "GitHub",
+    madeBy: "Made by",
     tomorrow: (sky, wind) => `Tomorrow's sky · ${sky}, ${wind}`,
     today: (sky, wind) => `Today's sky · ${sky}, ${wind}`,
   },

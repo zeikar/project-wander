@@ -813,3 +813,23 @@ button {
     animation: none;
   }
 }
+
+/* Sits above the weather like the masthead. */
+.credit {
+  position: relative;
+  z-index: 11;
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  color: var(--faint);
+  text-align: center;
+}
+
+.credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.credit a:hover {
+  color: var(--ink);
+}

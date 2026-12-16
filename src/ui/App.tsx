@@ -117,6 +117,9 @@ export default function App() {
           {state.phase === "scene" && <SceneScreen {...props} />}
           {state.phase === "end" && <EndScreen {...props} />}
         </div>
+        <footer className="credit">
+          {strings.ui.madeBy} <a href="https://zeikar.dev/">Singular Gadget Lab</a>
+        </footer>
       </main>
     </StringsContext.Provider>
   );
